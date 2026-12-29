@@ -1,1 +1,0 @@
-import{t}from"./home-BSXB-UVV.js";var e=t(1,{mm:40.7});export{e as default};
