@@ -1,0 +1,1 @@
+var e={width:4096,height:3420,offset:{"polaroid-front":[-602,-260],"polaroid-side":[783,-407],"olympus-side":[2112,-273],"olympus-front":[-410,863],"olympus-back":[1250,849],"konica-front":[-642,1951],"konica-back":[926,1918]}};export{e as t};

@@ -1,0 +1,1 @@
+var e={url:null,replaces:2},t=-1.15,n=[0,-.18,-.3],r=[.34,-.3,-.34],i=[-.75,0,-.2],a={beside:[2.1,-.9299999999999999,.75,.22],front:[.95,-.9899999999999999,1.95,.16]},o=[.42,-.34,-.5],s={w:1.9,h:2.31},c={w:2.3,h:2.8,floor:t,eye:0,turn:-.2};export{a,r as c,e as i,n as l,o as n,c as o,t as r,s,i as t};
