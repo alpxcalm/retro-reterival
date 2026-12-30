@@ -1,0 +1,1 @@
+import{ft as e,lt as t}from"./index-BLTkzdgE.js";var n=e(t(),1),r=class extends n.Component{state={failed:!1};static getDerivedStateFromError(){return{failed:!0}}render(){return this.state.failed?this.props.fallback:this.props.children}};export{r as t};

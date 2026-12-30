@@ -1,1 +1,0 @@
-import{at as e,ct as t}from"./index-CKaNbNV4.js";var n=t(e(),1),r=class extends n.Component{state={failed:!1};static getDerivedStateFromError(){return{failed:!0}}render(){return this.state.failed?this.props.fallback:this.props.children}};export{r as t};
